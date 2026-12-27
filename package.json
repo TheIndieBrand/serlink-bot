@@ -1,0 +1,21 @@
+{
+    "name": "serlink-bot",
+    "version": "1.0.0",
+    "private": true,
+    "type": "module",
+    "description": "SerLink en Discord: guarda mensajes y notas en tu cerebro.",
+    "module": "src/index.ts",
+    "scripts": {
+        "start": "bun run src/index.ts",
+        "dev": "bun --watch run src/index.ts",
+        "check": "tsc --noEmit",
+        "test": "bun test"
+    },
+    "dependencies": {
+        "seyfert": "6.2.1"
+    },
+    "devDependencies": {
+        "@types/bun": "^1.5.0",
+        "typescript": "^7.1.2"
+    }
+}
